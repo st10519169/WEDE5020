@@ -1,0 +1,145 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Start a Design | Swanky Customisation</title>
+  <meta name="description" content="Tell Swanky Customisation about your custom apparel project and get a free quote for screen printing, embroidery, or DTF transfers.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=Anton&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css_assets/style.css">
+</head>
+<body>
+
+  <a class="skip-link" href="#main-content">Skip to main content</a>
+
+  <header class="site-header">
+    <nav class="nav-bar" aria-label="Primary navigation">
+      <a href="index.html" class="logo">Swanky<span>.</span></a>
+      <button class="nav-toggle" aria-label="Toggle navigation menu" aria-expanded="false">&#9776;</button>
+      <ul class="nav-links">
+        <li><a href="index.html">Home</a></li>
+        <li><a href="about.html">About Us</a></li>
+        <li><a href="services.html">Services</a></li>
+        <li><a href="enquiry.html" aria-current="page">Start a Design</a></li>
+        <li><a href="contact.html">Contact</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main id="main-content">
+
+    <section class="hero" style="padding: 3.5rem 0 3rem;">
+      <div class="container">
+        <span class="hero-eyebrow">Start a Design</span>
+        <h1>Tell us your idea.</h1>
+        <p class="lede">Fill in the form below — include a reference image if you have one — and we'll come back to you with a free quote within two working days.</p>
+      </div>
+    </section>
+
+    <section>
+      <div class="container">
+
+        <!-- ============ ENQUIRY FORM ============
+             Client-side validation only — see js_assets/script.js.
+             File input is for reference; no back end exists in this
+             project, so no file is actually uploaded anywhere. -->
+        <form id="enquiry-form" data-validate novalidate>
+
+          <div class="form-success" role="status">Thanks — your design enquiry has been received. We'll be in touch within two working days with a free quote.</div>
+          <div class="form-error" role="alert">Please correct the highlighted fields and try again.</div>
+
+          <div class="form-row">
+            <label for="name" class="required">Full Name</label>
+            <input type="text" id="name" name="name" required autocomplete="name">
+          </div>
+
+          <div class="form-row">
+            <label for="email" class="required">Email Address</label>
+            <input type="email" id="email" name="email" required autocomplete="email">
+          </div>
+
+          <div class="form-row">
+            <label for="phone" class="required">Phone Number</label>
+            <input type="tel" id="phone" name="phone" required autocomplete="tel" placeholder="e.g. 082 123 4567">
+          </div>
+
+          <div class="form-row">
+            <label for="technique" class="required">Preferred Technique</label>
+            <select id="technique" name="technique" required>
+              <option value="">Please select...</option>
+              <option value="screen-printing">Screen Printing</option>
+              <option value="embroidery">Embroidery</option>
+              <option value="dtf">DTF Transfer</option>
+              <option value="not-sure">Not sure — recommend one for me</option>
+            </select>
+          </div>
+
+          <div class="form-row">
+            <label for="garment">Garment Type</label>
+            <select id="garment" name="garment">
+              <option value="">Please select...</option>
+              <option value="tshirt">T-Shirt</option>
+              <option value="hoodie">Hoodie</option>
+              <option value="cap">Cap</option>
+              <option value="jacket">Jacket</option>
+              <option value="other">Other</option>
+            </select>
+          </div>
+
+          <div class="form-row">
+            <label for="quantity" class="required">Quantity</label>
+            <input type="number" id="quantity" name="quantity" min="1" value="1" required>
+          </div>
+
+          <div class="form-row">
+            <label for="message" class="required">Describe your design</label>
+            <textarea id="message" name="message" rows="5" required placeholder="e.g. colours, placement, text, deadline"></textarea>
+          </div>
+
+          <div class="form-row">
+            <label for="reference-image">Reference Image (optional)</label>
+            <input type="file" id="reference-image" name="reference-image" accept="image/*">
+            <p id="file-preview" class="file-preview"></p>
+          </div>
+
+          <p class="form-note">Fields marked with * are required. We'll never share your details with third parties.</p>
+
+          <button type="submit" class="btn">Submit Enquiry</button>
+        </form>
+
+      </div>
+    </section>
+
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div>
+          <h3>Swanky Customisation</h3>
+          <p>22 Fox Street, Maboneng, Johannesburg, 2094</p>
+        </div>
+        <div>
+          <h3>Site</h3>
+          <a href="index.html">Home</a>
+          <a href="about.html">About Us</a>
+          <a href="services.html">Services</a>
+          <a href="enquiry.html">Start a Design</a>
+          <a href="contact.html">Contact</a>
+        </div>
+        <div>
+          <h3>Contact</h3>
+          <a href="tel:+27110458800">011 045 8800</a>
+          <a href="mailto:hello@swankycustomisation.co.za">hello@swankycustomisation.co.za</a>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        &copy; <span class="current-year">2026</span> Swanky Customisation. All rights reserved.
+      </div>
+    </div>
+  </footer>
+
+  <script src="js_assets/script.js"></script>
+</body>
+</html>
